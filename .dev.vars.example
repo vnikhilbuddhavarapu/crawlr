@@ -1,0 +1,9 @@
+# Cloudflare API credentials for local development
+# Copy this file to .dev.vars and fill in your values
+
+# Your Cloudflare Account ID (found in the dashboard URL or Workers overview)
+CF_ACCOUNT_ID=your_account_id_here
+
+# API Token with "Browser Rendering - Edit" permission
+# Create at: https://dash.cloudflare.com/profile/api-tokens
+CF_API_TOKEN=your_api_token_here
